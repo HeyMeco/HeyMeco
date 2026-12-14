@@ -5,3 +5,5 @@
 <br>Here I mostly work with embedded hardware in my spare time.
 
 You can also find me on [LinkedIn](https://www.linkedin.com/in/mecid-urganci-b056b41aa/)
+
+![GitHub Stars](https://img.shields.io/github/stars/HeyMeco)
